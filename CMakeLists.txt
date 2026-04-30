@@ -44,9 +44,6 @@ list(GET GIT_RELEASE 2 GIT_PATCH)
 
 configure_file(${CMAKE_SOURCE_DIR}/VERSION_SRC ${CMAKE_SOURCE_DIR}/VERSION @ONLY)
 
-# Add project-local board definitions
-list(APPEND BOARD_ROOT ${CMAKE_SOURCE_DIR})
-
 # Zephyr
 find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
 project(NONE)
