@@ -3,6 +3,7 @@
 
 board:
   name: nanoSlime
+  full_name: nanoSlime
   vendor: nanoslime
   socs:
     - name: nrf52833
